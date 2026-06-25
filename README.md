@@ -1,1 +1,1 @@
-
+Professor, eu não consegui finalizar o site. Eu sei que eu tive muito tempo pra fazer mas eu meio que cometi um erro. Eu me prendi a algo do site que eu queria fazer e que eu preferi fazer primeiro, pois se eu fizesse o resto do site e depois fazer esse algo que eu me prendi, eu teria que mexer no site inteiro de novo para arrumar. Eu ainda pretendo terminar o site. Eu sei que o prazo de entrega extendido é dia 25/06 mas se você aceitar eu terminar e isso mudar minha nota final, eu irei terminar. O site no momento está com alguns erros. Eu falo mais na aula amanhã.
